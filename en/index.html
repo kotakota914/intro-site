@@ -361,6 +361,10 @@
   }
 
   .like { overflow: hidden; } .like .like-photo { display: block; max-width: none; width: calc(100% + 44px); margin: -24px -22px 18px; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 16px 16px 0 0; }
+
+  .poster-link { display: block; margin: 4px 0 18px; border: 1px solid var(--rule); border-radius: 12px; overflow: hidden; position: relative; }
+  .poster-link img { display: block; width: 100%; aspect-ratio: 3 / 2.4; object-fit: cover; object-position: top; }
+  .poster-link span { position: absolute; right: 10px; bottom: 10px; background: #111; color: #fff; font-size: 12px; font-weight: 700; padding: 6px 12px; border-radius: 999px; }
 </style>
 </head>
 <body>
@@ -603,9 +607,10 @@
         </details>
       </article>
       <article class="work">
-        <span class="tag">Project Design</span>
+        <span class="tag">Project Design · President&#x27;s Commendation</span>
         <h3>Does what you write change with the time of day?</h3>
         <p>A six-person team project comparing word patterns in essays written in the morning, at night and late at night using morphological analysis.</p>
+        <a class="poster-link" href="../assets/photos/pd-poster.jpg" target="_blank" rel="noopener"><img src="../assets/photos/pd-poster-s.jpg" alt="Research poster" loading="lazy"><span>View poster</span></a>
         <details>
           <summary>Read more</summary>
           <dl>
